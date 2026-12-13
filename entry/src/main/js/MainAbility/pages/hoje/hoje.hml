@@ -1,0 +1,8 @@
+<div class="container">
+  <text class="title">HOJE</text>
+  <text class="big">{{ diaSemana }} {{ data }}</text>
+  <div for="{{ compromissos }}">
+    <text class="item">{{ $item.hora }} - {{ $item.titulo }}</text>
+  </div>
+  <text class="footer">Dados de exemplo</text>
+</div>

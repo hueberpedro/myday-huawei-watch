@@ -1,0 +1,51 @@
+{
+  "app": {
+    "bundleName": "com.hueberpedro.myday",
+    "vendor": "Hueber Pedro",
+    "version": {
+      "code": 1,
+      "name": "1.0"
+    }
+  },
+  "deviceConfig": {
+    "default": {}
+  },
+  "module": {
+    "abilities": [
+      {
+        "description": "$string:description",
+        "icon": "$media:icon",
+        "label": "$string:app_name",
+        "name": ".MainAbility",
+        "type": "page",
+        "srcLanguage": "js",
+        "srcPath": "MainAbility"
+      }
+    ],
+    "deviceType": [
+      "liteWearable"
+    ],
+    "distro": {
+      "deliveryWithInstall": true,
+      "moduleName": "entry",
+      "moduleType": "entry"
+    },
+    "js": [
+      {
+        "name": ".MainAbility",
+        "pages": [
+          "pages/index/index",
+          "pages/hoje/hoje",
+          "pages/sono/sono",
+          "pages/corpo/corpo",
+          "pages/contas/contas",
+          "pages/meta/meta"
+        ],
+        "window": {
+          "autoDesignWidth": true,
+          "designWidth": 466
+        }
+      }
+    ]
+  }
+}

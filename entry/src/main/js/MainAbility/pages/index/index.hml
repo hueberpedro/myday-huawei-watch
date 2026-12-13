@@ -1,0 +1,9 @@
+<div class="container">
+  <text class="title">MyDay</text>
+  <input class="btn" type="button" value="Hoje" onclick="abrirHoje"></input>
+  <input class="btn" type="button" value="Sono" onclick="abrirSono"></input>
+  <input class="btn" type="button" value="Corpo" onclick="abrirCorpo"></input>
+  <input class="btn" type="button" value="Contas" onclick="abrirContas"></input>
+  <input class="btn" type="button" value="Meta" onclick="abrirMeta"></input>
+  <text class="footer">Atualizado {{ atualizadoEm }} (exemplo)</text>
+</div>

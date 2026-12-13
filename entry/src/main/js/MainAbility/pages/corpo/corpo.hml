@@ -1,0 +1,12 @@
+<div class="container">
+  <text class="title">CORPO</text>
+  <text class="label">Passos</text>
+  <text class="value">{{ passos }}</text>
+  <text class="label">Batimentos</text>
+  <text class="value">{{ batimentos }} bpm</text>
+  <text class="label">Oxigênio no sangue</text>
+  <text class="value">{{ spo2 }}%</text>
+  <text class="label">Nível de estresse</text>
+  <text class="value">{{ nivelEstresse }} ({{ estresse }})</text>
+  <text class="footer">Dados de exemplo</text>
+</div>

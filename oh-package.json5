@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.1.1",
+  "name": "myday",
+  "version": "1.0.0",
+  "description": "MyDay para GT 7 Pro",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.19"
+  }
+}

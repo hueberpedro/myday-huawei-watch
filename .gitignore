@@ -1,0 +1,27 @@
+# Artefatos de build
+build/
+**/build/
+*.hap
+*.apk
+*.idsig
+*.class
+*.dex
+node_modules/
+.hvigor/
+oh_modules/
+
+# Assinatura e segredos — nunca versionar
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.p7b
+*.cer
+local.properties
+.env
+.env.*
+
+# Dados reais gerados localmente (o exemplo versionado é fictício)
+myday.json
+pacotes.json

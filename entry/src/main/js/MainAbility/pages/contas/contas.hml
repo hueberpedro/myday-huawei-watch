@@ -1,0 +1,8 @@
+<div class="container">
+  <text class="title">CONTAS</text>
+  <div for="{{ contas }}">
+    <text class="item">{{ $item.nome }}</text>
+    <text class="value">{{ $item.valor }} - {{ $item.vence }}</text>
+  </div>
+  <text class="footer">Dados de exemplo</text>
+</div>

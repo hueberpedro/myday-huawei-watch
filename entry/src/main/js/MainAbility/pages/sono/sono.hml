@@ -1,0 +1,10 @@
+<div class="container">
+  <text class="title">RESUMO DO SONO</text>
+  <text class="big">{{ horas }}</text>
+  <text class="label">Despertares</text>
+  <text class="value">{{ despertares }}</text>
+  <text class="label">Qualidade</text>
+  <text class="value">{{ qualidade }}</text>
+  <text class="label">{{ resumo }}</text>
+  <text class="footer">Dados de exemplo</text>
+</div>
